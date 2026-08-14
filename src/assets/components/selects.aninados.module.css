@@ -1,0 +1,27 @@
+.container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.container label {
+  font-size: 1.2rem;
+}
+
+.container label::first-letter {
+  text-transform: uppercase;
+}
+
+.container select {
+  padding: 0.2rem;
+  background-color: rgb(44, 30, 114);
+  color: #fff;
+  border-radius: 0.5rem;
+  width: fit-content;
+}
+
+.container pre {
+  margin-top: 2rem;
+}
