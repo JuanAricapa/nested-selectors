@@ -15,7 +15,7 @@ Este proyecto fue realizado a partir de los conocimientos adquiridos con el doce
 ## 📦 Instalación
 
 ```bash
-git clone https://github.com/JuanAricapa/CRUD.git
+git clone https://github.com/JuanAricapa/nested-selectors.git
 npm install
 npm run dev
 ```
